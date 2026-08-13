@@ -1,0 +1,9 @@
+{
+    "name": "assurcima/platform",
+    "description": "Plateforme assurance CIMA en PHP",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "dompdf/dompdf": "^3.1"
+    }
+}
