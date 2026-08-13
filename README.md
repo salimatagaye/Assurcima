@@ -80,3 +80,4 @@ Application web PHP + MySQL (XAMPP) pour la gestion complete du cycle assurance:
 - Signature electronique integree (prestataire tiers)
 - MFA et politique de rotation mots de passe
 - Chiffrement des pieces jointes sensibles
+# Assurcima
